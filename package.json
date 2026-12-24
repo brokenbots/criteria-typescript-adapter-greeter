@@ -15,5 +15,11 @@
   },
   "dependencies": {
     "@criteria/adapter-sdk": "file:../criteria-typescript-adapter-sdk"
+  },
+  "overrides": {
+    "cross-spawn": "7.1.2",
+    "semver": "7.8.6",
+    "minimatch": "11.0.10",
+    "@isaacs/nonrecursive-glob-match": "1.1.0"
   }
 }
