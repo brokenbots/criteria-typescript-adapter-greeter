@@ -14,11 +14,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout adapter
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           path: criteria-typescript-adapter-greeter
       - name: Checkout SDK (sibling file dependency)
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           repository: brokenbots/criteria-typescript-adapter-sdk
           path: criteria-typescript-adapter-sdk
@@ -38,7 +38,7 @@ jobs:
     name: Vulnerability scan (osv-scanner)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Run osv-scanner
         uses: google/osv-scanner-action/osv-scanner-action@9a498708959aeaef5ef730655706c5a1df1edbc2 # v2.3.8
         with:
@@ -52,10 +52,10 @@ jobs:
     name: Dependency freshness (report-only)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           path: criteria-typescript-adapter-greeter
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           repository: brokenbots/criteria-typescript-adapter-sdk
           path: criteria-typescript-adapter-sdk
