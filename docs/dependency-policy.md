@@ -32,7 +32,7 @@ supply-chain wait.
 
 This repo deliberately runs **no automated dependency-update bot** (no Dependabot
 / Renovate). The dependency surface is small (the SDK is a local `file:` sibling;
-the only external runtime dep is the model SDK), so freshness is managed by
+there are no other external runtime dependencies), so freshness is managed by
 review against the tooling below rather than a stream of bot PRs:
 
 | Command | Tool | Answers |

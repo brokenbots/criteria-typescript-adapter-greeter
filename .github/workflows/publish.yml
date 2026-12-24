@@ -30,19 +30,19 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout adapter
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           path: criteria-typescript-adapter-greeter
 
       - name: Checkout SDK (sibling)
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           repository: brokenbots/criteria-typescript-adapter-sdk
           path: criteria-typescript-adapter-sdk
 
       - uses: oven-sh/setup-bun@v2
         with:
-          bun-version: latest
+          bun-version: 1.3.13
 
       - name: Build SDK
         working-directory: criteria-typescript-adapter-sdk
